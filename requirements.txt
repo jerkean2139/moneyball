@@ -1,0 +1,17 @@
+# Core
+fastapi==0.135.3
+uvicorn==0.44.0
+requests==2.33.1
+python-dotenv==1.2.2
+
+# Data sources
+MLB-StatsAPI
+pybaseball
+nba_api
+
+# Card image generation
+Pillow
+
+# Optional: AI postmortems on settled picks (run_settle.py; skipped if
+# ANTHROPIC_API_KEY is unset)
+anthropic

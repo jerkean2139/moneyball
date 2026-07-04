@@ -1,0 +1,29 @@
+[project]
+name = "moneyball"
+version = "1.0.0"
+description = "Sports betting analytics: MLB & NBA daily picks, horse racing cards, Kelly staking, backtesting, and Telegram alerts"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+minversion = "9.0"
+testpaths = ["tests"]
+python_files = "test_*.py"
+addopts = "-ra --strict-markers --strict-config"
+markers = [
+    "unit: fast, isolated tests with no live services",
+    "integration: tests that talk to real services",
+    "slow: long-running tests",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["strategy", "model"]
+omit = [
+    "*/tests/*",
+    "*/init_db.py",
+    "*/__init__.py",
+]
+
+[tool.coverage.report]
+precision = 1
+show_missing = true

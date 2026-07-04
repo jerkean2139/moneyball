@@ -1,0 +1,28 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install test dependencies
+        # Deliberately minimal slice: the unit suite stubs `requests` and
+        # uses temp SQLite DBs, so it needs no data-source or alerting deps.
+        run: pip install pytest==9.0.3 pytest-cov==7.0.0
+
+      - name: Run unit tests
+        run: >
+          pytest tests/unit
+          --cov=strategy --cov=model
+          --cov-report=term-missing --cov-report=xml
+          -m "not integration and not slow"

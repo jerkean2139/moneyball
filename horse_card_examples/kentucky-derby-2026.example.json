@@ -1,0 +1,35 @@
+{
+  "_note": "SYNTHETIC SAMPLE DATA — replace with real 2026 entries before scoring. Field/connections/figures here are illustrative only so you can see the shape and run the model end-to-end.",
+  "race_context": {
+    "track": "Churchill Downs",
+    "race_number": 12,
+    "distance_furlongs": 10.0,
+    "surface": "dirt",
+    "field_size": 20,
+    "race_class": "G1",
+    "purse": 5000000,
+    "off_at_local": "2026-05-02T18:57"
+  },
+  "horses": [
+    {"name": "Vanguard",       "post":  1, "ml_odds": 1500, "jockey": "Example J1", "trainer": "Example T1", "running_style": "S", "speed_fig":  98, "class_rating": 100, "last_3_finishes": [4, 2, 3], "days_since": 28, "distance_fit":  0.4, "surface_fit":  0.4, "trainer_win_pct": 0.18, "jockey_win_pct": 0.16},
+    {"name": "Stable Genius",  "post":  2, "ml_odds":  500, "jockey": "Example J2", "trainer": "Example T2", "running_style": "P", "speed_fig": 104, "class_rating": 110, "last_3_finishes": [1, 1, 2], "days_since": 21, "distance_fit":  0.7, "surface_fit":  0.6, "trainer_win_pct": 0.22, "jockey_win_pct": 0.21},
+    {"name": "Tape Dancer",    "post":  3, "ml_odds": 2000, "jockey": "Example J3", "trainer": "Example T3", "running_style": "E", "speed_fig":  92, "class_rating":  90, "last_3_finishes": [5, 4, 6], "days_since": 35, "distance_fit": -0.2, "surface_fit":  0.0, "trainer_win_pct": 0.12, "jockey_win_pct": 0.11},
+    {"name": "Bourbon Bandit", "post":  4, "ml_odds":  800, "jockey": "Example J4", "trainer": "Example T4", "running_style": "P", "speed_fig": 100, "class_rating": 102, "last_3_finishes": [2, 3, 1], "days_since": 28, "distance_fit":  0.5, "surface_fit":  0.5, "trainer_win_pct": 0.19, "jockey_win_pct": 0.17},
+    {"name": "Iron Charge",    "post":  5, "ml_odds": 1200, "jockey": "Example J5", "trainer": "Example T5", "running_style": "E", "speed_fig":  96, "class_rating":  95, "last_3_finishes": [3, 1, 4], "days_since": 14, "distance_fit":  0.0, "surface_fit":  0.3, "trainer_win_pct": 0.15, "jockey_win_pct": 0.14},
+    {"name": "Saturate",       "post":  6, "ml_odds": 1500, "jockey": "Example J6", "trainer": "Example T6", "running_style": "S", "speed_fig":  99, "class_rating":  98, "last_3_finishes": [2, 2, 5], "days_since": 21, "distance_fit":  0.6, "surface_fit":  0.4, "trainer_win_pct": 0.16, "jockey_win_pct": 0.15},
+    {"name": "Final Word",     "post":  7, "ml_odds":  600, "jockey": "Example J7", "trainer": "Example T7", "running_style": "P", "speed_fig": 102, "class_rating": 108, "last_3_finishes": [1, 2, 1], "days_since": 28, "distance_fit":  0.6, "surface_fit":  0.5, "trainer_win_pct": 0.21, "jockey_win_pct": 0.19},
+    {"name": "Twilight Run",   "post":  8, "ml_odds": 1500, "jockey": "Example J8", "trainer": "Example T8", "running_style": "S", "speed_fig":  97, "class_rating":  96, "last_3_finishes": [3, 4, 2], "days_since": 35, "distance_fit":  0.3, "surface_fit":  0.2, "trainer_win_pct": 0.14, "jockey_win_pct": 0.12},
+    {"name": "Forge",          "post":  9, "ml_odds": 1000, "jockey": "Example J9", "trainer": "Example T9", "running_style": "E", "speed_fig":  98, "class_rating":  94, "last_3_finishes": [1, 3, 5], "days_since": 21, "distance_fit":  0.1, "surface_fit":  0.4, "trainer_win_pct": 0.17, "jockey_win_pct": 0.15},
+    {"name": "Cathedral",      "post": 10, "ml_odds":  900, "jockey": "Example J10","trainer": "Example T10","running_style": "P", "speed_fig":  99, "class_rating": 100, "last_3_finishes": [2, 1, 3], "days_since": 28, "distance_fit":  0.4, "surface_fit":  0.4, "trainer_win_pct": 0.18, "jockey_win_pct": 0.16},
+    {"name": "Patchwork",      "post": 11, "ml_odds": 1200, "jockey": "Example J11","trainer": "Example T11","running_style": "S", "speed_fig": 100, "class_rating": 102, "last_3_finishes": [3, 2, 1], "days_since": 28, "distance_fit":  0.5, "surface_fit":  0.5, "trainer_win_pct": 0.20, "jockey_win_pct": 0.18},
+    {"name": "Heat Wave",      "post": 12, "ml_odds": 2500, "jockey": "Example J12","trainer": "Example T12","running_style": "E", "speed_fig":  90, "class_rating":  88, "last_3_finishes": [6, 5, 4], "days_since": 21, "distance_fit": -0.3, "surface_fit":  0.0, "trainer_win_pct": 0.10, "jockey_win_pct": 0.10},
+    {"name": "Equinox",        "post": 13, "ml_odds": 2500, "jockey": "Example J13","trainer": "Example T13","running_style": "S", "speed_fig":  93, "class_rating":  90, "last_3_finishes": [4, 5, 3], "days_since": 35, "distance_fit":  0.0, "surface_fit":  0.0, "trainer_win_pct": 0.11, "jockey_win_pct": 0.12},
+    {"name": "Mile High",      "post": 14, "ml_odds": 1500, "jockey": "Example J14","trainer": "Example T14","running_style": "P", "speed_fig":  97, "class_rating":  98, "last_3_finishes": [3, 2, 4], "days_since": 21, "distance_fit":  0.3, "surface_fit":  0.3, "trainer_win_pct": 0.16, "jockey_win_pct": 0.15},
+    {"name": "Mid Atlantic",   "post": 15, "ml_odds": 3000, "jockey": "Example J15","trainer": "Example T15","running_style": "S", "speed_fig":  92, "class_rating":  92, "last_3_finishes": [5, 6, 4], "days_since": 28, "distance_fit": -0.1, "surface_fit":  0.0, "trainer_win_pct": 0.12, "jockey_win_pct": 0.13},
+    {"name": "Glen Burn",      "post": 16, "ml_odds": 2000, "jockey": "Example J16","trainer": "Example T16","running_style": "E", "speed_fig":  95, "class_rating":  94, "last_3_finishes": [1, 4, 5], "days_since": 21, "distance_fit":  0.0, "surface_fit":  0.2, "trainer_win_pct": 0.13, "jockey_win_pct": 0.13},
+    {"name": "Northern Boy",   "post": 17, "ml_odds": 1200, "jockey": "Example J17","trainer": "Example T17","running_style": "P", "speed_fig":  98, "class_rating":  96, "last_3_finishes": [2, 3, 2], "days_since": 28, "distance_fit":  0.3, "surface_fit":  0.2, "trainer_win_pct": 0.15, "jockey_win_pct": 0.14},
+    {"name": "Wax Sealed",     "post": 18, "ml_odds": 3000, "jockey": "Example J18","trainer": "Example T18","running_style": "S", "speed_fig":  91, "class_rating":  90, "last_3_finishes": [6, 5, 7], "days_since": 28, "distance_fit": -0.2, "surface_fit": -0.1, "trainer_win_pct": 0.10, "jockey_win_pct": 0.10},
+    {"name": "Quarter Past",   "post": 19, "ml_odds": 5000, "jockey": "Example J19","trainer": "Example T19","running_style": "E", "speed_fig":  88, "class_rating":  85, "last_3_finishes": [7, 6, 5], "days_since": 35, "distance_fit": -0.4, "surface_fit": -0.2, "trainer_win_pct": 0.08, "jockey_win_pct": 0.09},
+    {"name": "Outpost",        "post": 20, "ml_odds": 5000, "jockey": "Example J20","trainer": "Example T20","running_style": "S", "speed_fig":  90, "class_rating":  88, "last_3_finishes": [5, 6, 7], "days_since": 42, "distance_fit": -0.2, "surface_fit": -0.1, "trainer_win_pct": 0.09, "jockey_win_pct": 0.10}
+  ]
+}

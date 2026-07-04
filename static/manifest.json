@@ -1,0 +1,13 @@
+{
+  "name": "Moneyball AI",
+  "short_name": "Moneyball",
+  "description": "MLB betting model — picks, parlays, props & chat",
+  "start_url": "/moneyball/app",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0a0e1a",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚾</text></svg>", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
