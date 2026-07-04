@@ -1,6 +1,7 @@
 [project]
 name = "moneyball"
 version = "1.0.0"
+license = { text = "UNLICENSED" }
 description = "Sports betting analytics: MLB & NBA daily picks, horse racing cards, Kelly staking, backtesting, and Telegram alerts"
 requires-python = ">=3.11"
 
